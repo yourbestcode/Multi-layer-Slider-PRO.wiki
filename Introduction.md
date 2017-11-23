@@ -1,9 +1,10 @@
 Welcome to the Multi-layer-Slider-PRO wiki!
 More details for Slider PRO - Prestashop slider module can be found  at: <a href="https://addons.prestashop.com/en/sliders-galleries/26873-slider-pro.html" rel="dofollow">https://addons.prestashop.com/en/sliders-galleries/26873-slider-pro.html</a>
+
 KEY FEATURES:
 
-Visual drag & drop Prestashop slider module
-Multi-layer Prestashop slider module
+Visual drag & drop Prestashop slider module<br/>
+Multi-layer Prestashop slider module<br/>
 Fully responsive home page slider
 HTML5/CSS3 transitions
 100% backend is implemented with jQuery ajax (no page reload guaranteed)
