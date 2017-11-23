@@ -1,5 +1,5 @@
 Welcome to the Multi-layer-Slider-PRO wiki!
-More details for Slider PRO - Prestashop slider module can be found  at: <a href="https://addons.prestashop.com/en/sliders-galleries/26873-slider-pro.html" rel="dofollow">https://addons.prestashop.com/en/sliders-galleries/26873-slider-pro.html</a>
+More details for Slider PRO - Prestashop slider module can be found  at: https://addons.prestashop.com/en/sliders-galleries/26873-slider-pro.html
 
 KEY FEATURES:
 
